@@ -1,13 +1,14 @@
-import React from 'react';
-import { useParams } from 'react-router-dom';
+import React from "react";
+import { useParams } from "react-router-dom";
 
-const user = () => {
-    const {userid} = useParams();
+const User = () => {
+  const { id } = useParams();
+
   return (
     <div>
-      User:{userid}
+      User: {id}
     </div>
   );
-}
+};
 
-export default user;
+export default User;
