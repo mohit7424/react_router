@@ -7,6 +7,7 @@ import Contact from './components/Contact/contact'
 import User from './components/user/user'
 import Github from './components/github/github'
 import './index.css'
+import github , { githubLoader } from './components/github/github'
 import { createRoutesFromElements, Route } from 'react-router-dom'
 import { RouterProvider,createBrowserRouter } from 'react-router-dom' 
 // const router = createBrowserRouter([   // This is the main router configuration for the application. It defines the routes and their corresponding components.
@@ -41,7 +42,12 @@ createRoutesFromElements (
 <Route path='about' element={<About />} />
 <Route path='contact' element={<Contact />} />
 <Route path='user/:id' element={<User />} />
-<Route path='github' element={<Github />} />
+<Route 
+loader={githubLoader}
+ path='github' 
+ element={<Github 
+ />} />
+
 </Route>
 )
 )
